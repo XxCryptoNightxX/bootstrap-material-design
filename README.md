@@ -1,3 +1,7 @@
+> Personal fork: a [scoped Babel 7 plugin compiler](https://github.com/XxCryptoNightxX/bootstrap-material-design/tree/modernize/babel-toolchain#fork-javascript-compiler-modernization) is available on `modernize/babel-toolchain`. It verifies the JavaScript modules only; this default branch retains the historical distribution and upstream reference.
+
+---
+
 <p align="center">
   <a href="https://mdbootstrap.com/docs/jquery/getting-started/download/">
     <img src="https://mdbootstrap.com/img/Marketing/general/logo/medium/mdb-r.png">
