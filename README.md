@@ -174,3 +174,15 @@ ________
 # PRO version
 
  - [Material Design for Bootstrap PRO](https://mdbootstrap.com/products/jquery-ui-kit/)
+
+## Fork JavaScript compiler modernization
+
+On the `modernize/babel-toolchain` branch, plugin compilation uses one pinned Babel 7 core/CLI/preset toolchain in `tools/plugin-compiler`. Install only that isolated toolchain (no legacy Sass installation):
+
+```sh
+npm ci --prefix tools/plugin-compiler --ignore-scripts
+npm run js-compile-plugins
+npm test --prefix tools/plugin-compiler
+```
+
+The actual input is `js/modules/*.js`; this checkout has no `js/src` directory. Output goes to ignored `js/dist/`. Tests compile every plugin, syntax-check the results, and execute a synthetic modern-syntax fixture. Source files, license headers, distributed bundles, and the legacy Gulp/Sass dependencies remain intact. This verifies the plugin compiler only; the historical Sass/Gulp build and browser behavior are not claimed as modernized or validated.

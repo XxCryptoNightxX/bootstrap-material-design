@@ -1,0 +1,10 @@
+{
+  "name": "mdb-fork-plugin-compiler",
+  "private": true,
+  "scripts": { "test": "node verify.cjs" },
+  "devDependencies": {
+    "@babel/core": "7.29.21",
+    "@babel/cli": "7.29.20",
+    "@babel/preset-env": "7.29.20"
+  }
+}
